@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>会社概要｜（有）カメイ塗装 | 越谷市の外壁・屋根塗装専門店</title>
+  <meta name="description" content="（有）カメイ塗装の会社概要。埼玉県越谷市大間野町。代表：亀井実。建設業許可：埼玉県知事許可 第050916号。外壁塗装・屋根塗装専門。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:#1a3a6e; --navy-dark:#0e2550;
+      --pink:#d63870; --pink-light:#e8538a; --pink-pale:#fce8f1;
+      --white:#ffffff; --off-white:#f7f9fc; --gray-light:#edf1f7;
+      --gray:#8090a8; --text:#1a2535; --text-light:#4a5a70;
+      --serif:'Noto Serif JP',serif; --sans:'Noto Sans JP',sans-serif;
+    }
+    html{scroll-behavior:smooth}
+    body{font-family:var(--sans);color:var(--text);background:var(--white);overflow-x:hidden}
+    img{max-width:100%;height:auto;display:block}
+    a{text-decoration:none;color:inherit}
+
+    /* HEADER */
+    .site-header{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--navy);box-shadow:0 2px 20px rgba(14,37,80,.35)}
+    .site-header::after{content:'';display:block;height:3px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink))}
+    .header-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:66px}
+    .logo a{display:flex;align-items:center;gap:12px;color:#fff}
+    .logo-mark{width:42px;height:42px;background:var(--pink);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:18px;color:#fff;flex-shrink:0;box-shadow:0 2px 8px rgba(214,56,112,.4)}
+    .logo-text .company{font-family:var(--serif);font-size:15px;font-weight:700;color:#fff;letter-spacing:.04em}
+    .logo-text .tagline{font-size:10px;color:rgba(255,255,255,.6);letter-spacing:.08em;margin-top:1px}
+    .global-nav ul{display:flex;list-style:none;gap:2px}
+    .global-nav a{display:block;padding:8px 13px;color:rgba(255,255,255,.82);font-size:13px;font-weight:500;border-radius:4px;transition:all .2s}
+    .global-nav a:hover,.global-nav a.active{color:#fff;background:rgba(255,255,255,.12)}
+    .header-tel{color:#fff;text-align:right;line-height:1.2}
+    .header-tel .tel-label{font-size:10px;color:rgba(255,255,255,.6)}
+    .header-tel .tel-num{font-size:19px;font-weight:700}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+    .hamburger span{width:24px;height:2px;background:#fff;border-radius:2px}
+    .mobile-menu{display:none;position:fixed;inset:0;top:69px;background:var(--navy-dark);z-index:999;padding:40px 24px;flex-direction:column}
+    .mobile-menu.open{display:flex}
+    .mobile-menu a{display:block;padding:18px 0;color:#fff;font-size:18px;font-family:var(--serif);border-bottom:1px solid rgba(255,255,255,.08)}
+
+    /* PAGE HERO */
+    .page-hero{margin-top:69px;position:relative;height:300px;display:flex;align-items:center;overflow:hidden}
+    .page-hero-bg{position:absolute;inset:0;background:url('https://picsum.photos/seed/suburban-house/1600/600') center/cover no-repeat}
+    .page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(14,37,80,.93) 0%,rgba(26,58,110,.76) 100%)}
+    .page-hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink));z-index:3}
+    .page-hero-content{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:0 40px}
+    .breadcrumb{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+    .breadcrumb a{font-size:12px;color:rgba(255,255,255,.6)}
+    .breadcrumb span{font-size:12px;color:rgba(255,255,255,.4)}
+    .page-hero-en{font-size:11px;font-weight:700;letter-spacing:.22em;color:#f0a0c8;text-transform:uppercase;margin-bottom:10px}
+    .page-hero-title{font-family:var(--serif);color:#fff;font-size:clamp(24px,4vw,42px);font-weight:700;line-height:1.4}
+
+    /* COMMON */
+    .container{max-width:1000px;margin:0 auto;padding:0 24px}
+    .container-wide{max-width:1200px;margin:0 auto;padding:0 24px}
+    .section-en{font-size:11px;font-weight:700;letter-spacing:.22em;color:var(--pink);text-transform:uppercase;margin-bottom:10px}
+    .section-title{font-family:var(--serif);font-size:clamp(22px,3vw,34px);font-weight:700;color:var(--navy);line-height:1.45}
+    .section-title span{color:var(--pink)}
+    .divider{width:50px;height:3px;background:var(--pink);margin:14px 0 0;border-radius:2px}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:16px 32px;font-size:15px;font-weight:700;border-radius:4px;letter-spacing:.05em;transition:all .25s;cursor:pointer;border:none}
+    .btn-primary{background:var(--pink);color:#fff}
+    .btn-primary:hover{background:var(--pink-light);transform:translateY(-2px);box-shadow:0 6px 20px rgba(214,56,112,.4)}
+
+    /* MESSAGE：白地＋左ネイビー→ピンクバー */
+    .sec-message{padding:88px 0;background:#fff;position:relative}
+    .sec-message::before{content:'';position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(to bottom,var(--navy) 0%,var(--pink) 100%)}
+    .message-wrap{display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:start}
+    .message-photo{border-radius:10px;overflow:hidden;box-shadow:0 8px 32px rgba(14,37,80,.15)}
+    .message-photo img{width:100%;height:360px;object-fit:cover}
+    .message-photo-caption{text-align:center;padding:14px;background:var(--navy);color:#fff}
+    .message-photo-caption .name{font-family:var(--serif);font-size:18px;font-weight:700}
+    .message-photo-caption .role{font-size:12px;color:rgba(255,255,255,.7);margin-top:2px}
+    .message-title{font-family:var(--serif);font-size:24px;font-weight:700;color:var(--navy);line-height:1.6;margin-bottom:22px}
+    .message-title em{color:var(--pink);font-style:normal}
+    .message-text{font-size:15px;color:var(--text-light);line-height:2.1}
+    .message-text p+p{margin-top:18px}
+    .message-sig{margin-top:28px;text-align:right}
+    .message-sig .sig-role{font-size:13px;color:var(--gray)}
+    .message-sig .sig-name{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--navy);margin-top:4px}
+
+    /* COMPANY TABLE：ドット背景 */
+    .sec-company{
+      padding:88px 0;
+      background-color:var(--off-white);
+      background-image:radial-gradient(circle,rgba(26,58,110,.05) 1px,transparent 1px);
+      background-size:28px 28px;
+    }
+    .ctable{width:100%;border-collapse:collapse}
+    .ctable tr{border-bottom:1px solid var(--gray-light)}
+    .ctable th{padding:18px 24px;text-align:left;font-size:14px;font-weight:700;color:var(--navy);background:#fff;width:30%;vertical-align:top;white-space:nowrap}
+    .ctable td{padding:18px 24px;font-size:14px;color:var(--text-light);line-height:1.8}
+    .ctable td a{color:var(--navy);font-weight:700}
+    .ctable tr:nth-child(4) th,.ctable tr:nth-child(4) td{background:#fff7f9}
+
+    /* STRENGTHS：ネイビー背景 */
+    .sec-strengths{
+      padding:88px 0;
+      background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy) 60%,#1f3d80 100%);
+      position:relative;overflow:hidden;
+    }
+    .sec-strengths::before{content:'';position:absolute;top:-150px;right:-150px;width:450px;height:450px;border-radius:50%;background:radial-gradient(circle,rgba(214,56,112,.15) 0%,transparent 70%)}
+    .sec-strengths .section-en{color:#f0a0c8}
+    .sec-strengths .section-title{color:#fff}
+    .sec-strengths .section-title span{color:#ffc0d8}
+    .sec-strengths .divider{background:var(--pink)}
+    .sgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;position:relative;z-index:1}
+    .scard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:28px;backdrop-filter:blur(4px);transition:transform .25s,background .25s}
+    .scard:hover{transform:translateY(-4px);background:rgba(255,255,255,.1)}
+    .scard-num{font-family:var(--serif);font-size:36px;font-weight:700;color:rgba(255,255,255,.15);line-height:1;margin-bottom:12px}
+    .scard-title{font-family:var(--serif);font-size:18px;font-weight:700;color:#fff;margin-bottom:12px}
+    .scard-title::before{content:'';display:inline-block;width:20px;height:3px;background:var(--pink);vertical-align:middle;margin-right:10px;border-radius:2px}
+    .scard-desc{font-size:14px;color:rgba(255,255,255,.75);line-height:1.9}
+
+    /* AREA：斜めストライプ */
+    .sec-area{
+      padding:88px 0;
+      background-color:#fafbfd;
+      background-image:repeating-linear-gradient(-45deg,transparent,transparent 18px,rgba(26,58,110,.03) 18px,rgba(26,58,110,.03) 36px);
+    }
+    .area-wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+    .area-list-title{font-family:var(--serif);font-size:18px;font-weight:700;color:var(--navy);margin-bottom:20px}
+    .area-tags{display:flex;flex-wrap:wrap;gap:10px}
+    .area-tag{background:#fff;border:2px solid var(--navy);color:var(--navy);font-size:13px;font-weight:700;padding:6px 16px;border-radius:20px}
+    .area-tag.primary{background:var(--navy);color:#fff}
+    .area-note{font-size:13px;color:var(--text-light);line-height:1.85;margin-top:16px}
+    .area-map{border-radius:8px;overflow:hidden;box-shadow:0 4px 20px rgba(14,37,80,.1)}
+    .area-map img{width:100%;height:300px;object-fit:cover}
+
+    /* CTA */
+    .cta-section{background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy) 60%,#1f3d80 100%);padding:88px 0;text-align:center;position:relative;overflow:hidden}
+    .cta-section::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink))}
+    .cta-section::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink))}
+    .cta-title{font-family:var(--serif);font-size:clamp(22px,3vw,36px);color:#fff;font-weight:700;margin-bottom:16px;line-height:1.5}
+    .cta-desc{color:rgba(255,255,255,.75);font-size:16px;margin-bottom:40px;line-height:1.85}
+    .cta-tel-wrap{margin-bottom:32px}
+    .cta-tel-label{font-size:13px;color:rgba(255,255,255,.6);margin-bottom:8px;letter-spacing:.1em}
+    .cta-tel{font-family:var(--serif);font-size:clamp(36px,5vw,56px);color:#fff;font-weight:700}
+    .cta-tel a{color:inherit}
+    .cta-hours{font-size:13px;color:rgba(255,255,255,.55);margin-top:6px}
+    .cta-btns{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+    .btn-cp{background:var(--pink);color:#fff}
+    .btn-cp:hover{background:var(--pink-light);transform:translateY(-2px);box-shadow:0 6px 20px rgba(214,56,112,.45)}
+    .btn-co{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45)}
+    .btn-co:hover{background:rgba(255,255,255,.1);border-color:#fff}
+
+    /* FOOTER */
+    .site-footer{background:var(--navy-dark)}
+    .site-footer::before{content:'';display:block;height:3px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink))}
+    .footer-main{max-width:1200px;margin:0 auto;padding:56px 24px 36px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+    .fc{font-family:var(--serif);font-size:16px;color:#fff;font-weight:700;margin-bottom:4px}
+    .ft{font-size:11px;color:rgba(255,255,255,.45);margin-bottom:16px}
+    .fa{font-size:13px;line-height:2;color:rgba(255,255,255,.6)}
+    .ftel{font-family:var(--serif);font-size:22px;font-weight:700;color:#fff;margin-top:10px}
+    .fnt{font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--pink);margin-bottom:14px;text-transform:uppercase}
+    .fnl{list-style:none}
+    .fnl li{margin-bottom:8px}
+    .fnl a{font-size:13px;color:rgba(255,255,255,.6);transition:color .2s}
+    .fnl a:hover{color:#fff}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:18px 24px;max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+    .fcopy{font-size:12px;color:rgba(255,255,255,.35)}
+    .float-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:900;background:var(--navy-dark);padding:12px 16px;box-shadow:0 -3px 20px rgba(0,0,0,.3);flex-direction:column;align-items:center;gap:6px;border-top:3px solid var(--pink)}
+    .float-cta-tel{color:#fff;font-size:22px;font-weight:700;font-family:var(--serif)}
+    .float-cta-tel a{color:inherit}
+    .float-cta-sub{font-size:11px;color:rgba(255,255,255,.55)}
+
+    @media(max-width:900px){
+      .global-nav,.header-tel{display:none}
+      .hamburger{display:flex}
+      .message-wrap{grid-template-columns:1fr}
+      .sgrid{grid-template-columns:1fr}
+      .area-wrap{grid-template-columns:1fr}
+      .footer-main{grid-template-columns:1fr;gap:28px}
+      .footer-bottom{flex-direction:column;gap:8px;text-align:center}
+      .sec-message::before{display:none}
+      .float-cta{display:flex}
+      body{padding-bottom:76px}
+    }
+    @media(max-width:600px){
+      .ctable th,.ctable td{padding:12px 14px}
+    }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo"><a href="index.html"><div class="logo-mark">亀</div><div class="logo-text"><div class="company">（有）カメイ塗装</div><div class="tagline">Office Kamei Toso / 越谷市の外壁・屋根塗装専門店</div></div></a></div>
+    <nav class="global-nav"><ul><li><a href="index.html">TOP</a></li><li><a href="service.html">サービス</a></li><li><a href="works.html">施工実績</a></li><li><a href="company.html" class="active">会社概要</a></li><li><a href="contact.html">お問い合わせ</a></li></ul></nav>
+    <div class="header-tel"><div class="tel-label">無料相談・お見積り</div><div class="tel-num">048-988-1789</div></div>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMenu()">TOP</a><a href="service.html" onclick="toggleMenu()">サービス案内</a><a href="works.html" onclick="toggleMenu()">施工実績</a><a href="company.html" onclick="toggleMenu()">会社概要</a><a href="contact.html" onclick="toggleMenu()">お問い合わせ</a>
+</div>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">TOP</a><span>›</span><span style="color:rgba(255,255,255,.7)">会社概要</span></div>
+    <div class="page-hero-en">Company</div>
+    <h1 class="page-hero-title">会社概要</h1>
+  </div>
+</section>
+
+<!-- 代表メッセージ：白地＋左バー -->
+<section class="sec-message">
+  <div class="container">
+    <div style="margin-bottom:48px"><div class="section-en">Message</div><h2 class="section-title">代表<span>メッセージ</span></h2><div class="divider"></div></div>
+    <div class="message-wrap">
+      <div>
+        <div class="message-photo">
+          <img src="https://picsum.photos/seed/construction-site/560/720" alt="代表 亀井実">
+          <div class="message-photo-caption"><div class="name">亀井 実</div><div class="role">（有）カメイ塗装 代表</div></div>
+        </div>
+      </div>
+      <div>
+        <h2 class="message-title">地域の皆さまのお住まいを、<br>誠実な仕事で<em>長く守り続けます</em>。</h2>
+        <div class="message-text">
+          <p>（有）カメイ塗装のホームページをご覧いただき、ありがとうございます。代表の亀井実と申します。</p>
+          <p>私が塗装の仕事を始めてから30年以上が経ちました。越谷市を中心に、地域の皆さまの大切なお住まいの外壁・屋根塗装を手がけてまいりました。その中でずっと大切にしてきたのは、「丁寧な仕事」と「誠実な対応」というシンプルなことです。</p>
+          <p>外壁塗装・屋根塗装は、一般の方には判断が難しい工事です。だからこそ、見えないところも手を抜かず、お客様に正直に説明し、納得していただいてから工事を進めるようにしています。「また頼みたい」「知人に紹介したい」そう思っていただけることが、私の一番の喜びです。</p>
+          <p>点検・お見積りは無料で対応しております。外壁や屋根のことで少しでも気になることがあれば、お気軽にご相談ください。</p>
+        </div>
+        <div class="message-sig"><div class="sig-role">（有）カメイ塗装 代表</div><div class="sig-name">亀井 実</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 会社情報：ドット背景 -->
+<section class="sec-company">
+  <div class="container">
+    <div style="margin-bottom:48px"><div class="section-en">Company Profile</div><h2 class="section-title">会社<span>情報</span></h2><div class="divider"></div></div>
+    <table class="ctable">
+      <tr><th>会社名</th><td>有限会社 カメイ塗装（Office Kamei Toso）</td></tr>
+      <tr><th>代表者</th><td>亀井 実（かめい みのる）</td></tr>
+      <tr><th>所在地</th><td>〒343-0844<br>埼玉県越谷市大間野町3-27-3</td></tr>
+      <tr><th>建設業許可</th><td>埼玉県知事許可（般-3）第050916号<br><span style="font-size:12px;color:var(--gray)">塗装工事業</span></td></tr>
+      <tr><th>電話番号</th><td><a href="tel:0489881789">048-988-1789</a></td></tr>
+      <tr><th>FAX番号</th><td>048-988-1790</td></tr>
+      <tr><th>主な事業内容</th><td>外壁塗装工事・屋根塗装工事・防水工事・シーリング工事・付帯部塗装工事</td></tr>
+      <tr><th>施工エリア</th><td>越谷市・草加市・春日部市・川口市・吉川市・三郷市・八潮市・その他埼玉県全域</td></tr>
+      <tr><th>対応時間</th><td>8:00〜18:00（土日祝日も対応）</td></tr>
+      <tr><th>保証</th><td>工事保証 最大10年</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 強み：ネイビー背景 -->
+<section class="sec-strengths">
+  <div class="container-wide">
+    <div style="text-align:center;margin-bottom:56px"><div class="section-en">Strengths</div><h2 class="section-title">カメイ塗装の<span>強み</span></h2><div class="divider" style="margin:14px auto 0"></div></div>
+    <div class="sgrid">
+      <div class="scard"><div class="scard-num">01</div><h3 class="scard-title">職人直営・中間コストゼロ</h3><p class="scard-desc">代表・亀井が現場に直接入ります。下請けへの外注なし。中間マージンをカットした分だけ、同じ予算でより良い塗料・丁寧な施工をご提供できます。</p></div>
+      <div class="scard"><div class="scard-num">02</div><h3 class="scard-title">越谷市密着30年以上の信頼</h3><p class="scard-desc">越谷市・草加市・春日部市を中心に500件以上の施工実績。地域の方々との長いお付き合いの中で育まれた信頼を大切にしています。リピート・ご紹介が多いのが誇りです。</p></div>
+      <div class="scard"><div class="scard-num">03</div><h3 class="scard-title">建設業許可取得・安心の対応</h3><p class="scard-desc">埼玉県知事許可（第050916号）を取得。法令を遵守した適正な工事をお約束します。近隣への挨拶・養生・清掃まで丁寧に対応します。</p></div>
+      <div class="scard"><div class="scard-num">04</div><h3 class="scard-title">工事後10年保証・長期サポート</h3><p class="scard-desc">工事完了後に保証書を発行。万一の不具合には迅速に対応します。「工事が終わったら連絡が取れない」という不安は一切ありません。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- エリア：斜めストライプ -->
+<section class="sec-area">
+  <div class="container-wide">
+    <div style="margin-bottom:48px"><div class="section-en">Service Area</div><h2 class="section-title">施工<span>エリア</span></h2><div class="divider"></div></div>
+    <div class="area-wrap">
+      <div>
+        <div class="area-list-title">主な施工対応エリア</div>
+        <div class="area-tags">
+          <span class="area-tag primary">越谷市（主要エリア）</span>
+          <span class="area-tag">草加市</span><span class="area-tag">春日部市</span><span class="area-tag">川口市</span>
+          <span class="area-tag">吉川市</span><span class="area-tag">三郷市</span><span class="area-tag">八潮市</span>
+          <span class="area-tag">松伏町</span><span class="area-tag">さいたま市</span><span class="area-tag">蕨市</span><span class="area-tag">戸田市</span>
+        </div>
+        <p class="area-note">※上記以外のエリアもお気軽にご相談ください。<br>埼玉県内であれば対応可能な場合がございます。<br>まずはお電話 <strong>048-988-1789</strong> にてご確認ください。</p>
+        <div style="margin-top:24px"><a href="contact.html" class="btn btn-primary">無料点検を依頼する</a></div>
+      </div>
+      <div>
+        <div class="area-map"><img src="https://picsum.photos/seed/map-area/700/600" alt="施工エリアマップ"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container-wide">
+    <h2 class="cta-title">外壁・屋根のご相談、お気軽にどうぞ</h2>
+    <p class="cta-desc">点検・お見積りはすべて無料。しつこい営業は一切いたしません。<br>越谷市・草加市・春日部市など埼玉県全域対応。</p>
+    <div class="cta-tel-wrap"><div class="cta-tel-label">📞 お気軽にお電話ください（8:00〜18:00）</div><div class="cta-tel"><a href="tel:0489881789">048-988-1789</a></div><div class="cta-hours">土日祝日もご対応。FAX：048-988-1790</div></div>
+    <div class="cta-btns"><a href="contact.html" class="btn btn-cp">メールでお問い合わせ</a><a href="works.html" class="btn btn-co">施工実績を見る</a></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-main">
+    <div><div class="fc">（有）カメイ塗装</div><div class="ft">Office Kamei Toso</div><p class="fa">〒343-0844<br>埼玉県越谷市大間野町3-27-3<br>建設業許可：埼玉県知事許可 第050916号</p><div class="ftel">048-988-1789</div></div>
+    <div><div class="fnt">Menu</div><ul class="fnl"><li><a href="index.html">トップページ</a></li><li><a href="service.html">サービス案内</a></li><li><a href="works.html">施工実績</a></li><li><a href="company.html">会社概要</a></li><li><a href="contact.html">お問い合わせ</a></li></ul></div>
+    <div><div class="fnt">Service</div><ul class="fnl"><li><a href="service.html#gaiheki">外壁塗装</a></li><li><a href="service.html#yane">屋根塗装</a></li><li><a href="service.html#bousui">防水工事</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><div class="fcopy">© 2024 （有）カメイ塗装 All Rights Reserved.</div><div style="font-size:12px;color:rgba(255,255,255,.3)">埼玉県知事許可（般-3）第050916号</div></div>
+</footer>
+<div class="float-cta"><div class="float-cta-tel"><a href="tel:0489881789">📞 048-988-1789</a></div><div class="float-cta-sub">無料見積り受付中 ／ 8:00〜18:00</div></div>
+<script>function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}</script>
+</body>
+</html>

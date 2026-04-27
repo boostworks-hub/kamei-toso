@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ｜（有）カメイ塗装 | 越谷市の外壁・屋根塗装専門店</title>
+  <meta name="description" content="（有）カメイ塗装へのお問い合わせ。無料点検・無料お見積りはお電話またはフォームから。越谷市・草加市・春日部市など埼玉県全域対応。TEL：048-988-1789">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:#1a3a6e; --navy-dark:#0e2550;
+      --pink:#d63870; --pink-light:#e8538a; --pink-pale:#fce8f1;
+      --white:#ffffff; --off-white:#f7f9fc; --gray-light:#edf1f7;
+      --gray:#8090a8; --text:#1a2535; --text-light:#4a5a70;
+      --serif:'Noto Serif JP',serif; --sans:'Noto Sans JP',sans-serif;
+    }
+    html{scroll-behavior:smooth}
+    body{font-family:var(--sans);color:var(--text);background:var(--white);overflow-x:hidden}
+    img{max-width:100%;height:auto;display:block}
+    a{text-decoration:none;color:inherit}
+
+    /* HEADER */
+    .site-header{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--navy);box-shadow:0 2px 20px rgba(14,37,80,.35)}
+    .site-header::after{content:'';display:block;height:3px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink))}
+    .header-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:66px}
+    .logo a{display:flex;align-items:center;gap:12px;color:#fff}
+    .logo-mark{width:42px;height:42px;background:var(--pink);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:18px;color:#fff;flex-shrink:0;box-shadow:0 2px 8px rgba(214,56,112,.4)}
+    .logo-text .company{font-family:var(--serif);font-size:15px;font-weight:700;color:#fff;letter-spacing:.04em}
+    .logo-text .tagline{font-size:10px;color:rgba(255,255,255,.6);letter-spacing:.08em;margin-top:1px}
+    .global-nav ul{display:flex;list-style:none;gap:2px}
+    .global-nav a{display:block;padding:8px 13px;color:rgba(255,255,255,.82);font-size:13px;font-weight:500;border-radius:4px;transition:all .2s}
+    .global-nav a:hover,.global-nav a.active{color:#fff;background:rgba(255,255,255,.12)}
+    .header-tel{color:#fff;text-align:right;line-height:1.2}
+    .header-tel .tel-label{font-size:10px;color:rgba(255,255,255,.6)}
+    .header-tel .tel-num{font-size:19px;font-weight:700}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+    .hamburger span{width:24px;height:2px;background:#fff;border-radius:2px}
+    .mobile-menu{display:none;position:fixed;inset:0;top:69px;background:var(--navy-dark);z-index:999;padding:40px 24px;flex-direction:column}
+    .mobile-menu.open{display:flex}
+    .mobile-menu a{display:block;padding:18px 0;color:#fff;font-size:18px;font-family:var(--serif);border-bottom:1px solid rgba(255,255,255,.08)}
+
+    /* PAGE HERO */
+    .page-hero{margin-top:69px;position:relative;height:300px;display:flex;align-items:center;overflow:hidden}
+    .page-hero-bg{position:absolute;inset:0;background:url('https://picsum.photos/seed/construction-site/1600/600') center/cover no-repeat}
+    .page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(14,37,80,.93) 0%,rgba(26,58,110,.76) 100%)}
+    .page-hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink));z-index:3}
+    .page-hero-content{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:0 40px}
+    .breadcrumb{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+    .breadcrumb a{font-size:12px;color:rgba(255,255,255,.6)}
+    .breadcrumb span{font-size:12px;color:rgba(255,255,255,.4)}
+    .page-hero-en{font-size:11px;font-weight:700;letter-spacing:.22em;color:#f0a0c8;text-transform:uppercase;margin-bottom:10px}
+    .page-hero-title{font-family:var(--serif);color:#fff;font-size:clamp(24px,4vw,42px);font-weight:700;line-height:1.4}
+
+    /* CONTACT SECTION：ドット背景 */
+    .contact-section{
+      padding:88px 0;
+      background-color:var(--off-white);
+      background-image:radial-gradient(circle,rgba(26,58,110,.05) 1px,transparent 1px);
+      background-size:28px 28px;
+    }
+    .container{max-width:900px;margin:0 auto;padding:0 24px}
+    .container-wide{max-width:1200px;margin:0 auto;padding:0 24px}
+    .section-en{font-size:11px;font-weight:700;letter-spacing:.22em;color:var(--pink);text-transform:uppercase;margin-bottom:10px}
+    .section-title{font-family:var(--serif);font-size:clamp(22px,3vw,34px);font-weight:700;color:var(--navy);line-height:1.45;text-align:center}
+    .section-title span{color:var(--pink)}
+    .divider{width:50px;height:3px;background:var(--pink);margin:14px auto 0;border-radius:2px}
+
+    /* TEL CARDS */
+    .tel-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:56px}
+    .tel-card{border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(14,37,80,.1)}
+    .tel-card-header{padding:20px 28px}
+    .tel-card-header.navy{background:var(--navy)}
+    .tel-card-header.pink{background:var(--pink)}
+    .tel-card-title{font-family:var(--serif);font-size:18px;font-weight:700;color:#fff;margin-bottom:4px}
+    .tel-card-sub{font-size:12px;color:rgba(255,255,255,.75)}
+    .tel-card-body{background:#fff;padding:24px 28px}
+    .tel-num-large{font-family:var(--serif);font-size:clamp(26px,4vw,38px);font-weight:700;color:var(--navy);letter-spacing:.05em}
+    .tel-num-large a{color:inherit}
+    .tel-hours{font-size:13px;color:var(--gray);margin-top:6px}
+    .tel-note{font-size:12px;color:var(--text-light);margin-top:10px;line-height:1.7}
+
+    /* FORM */
+    .form-wrap{background:#fff;border-radius:12px;box-shadow:0 4px 32px rgba(14,37,80,.1);overflow:hidden}
+    .form-header{background:linear-gradient(135deg,var(--navy-dark),var(--navy));padding:32px 40px;position:relative;overflow:hidden}
+    .form-header::before{content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(214,56,112,.2) 0%,transparent 70%)}
+    .form-header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink))}
+    .form-header-title{font-family:var(--serif);font-size:22px;font-weight:700;color:#fff;margin-bottom:6px;position:relative;z-index:1}
+    .form-header-sub{font-size:14px;color:rgba(255,255,255,.7);position:relative;z-index:1}
+    .form-body{padding:40px}
+    .form-row{margin-bottom:28px}
+    .form-label{display:block;font-size:14px;font-weight:700;color:var(--navy);margin-bottom:8px;letter-spacing:.03em}
+    .form-required{display:inline-block;background:var(--pink);color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:2px;margin-left:8px;letter-spacing:.05em}
+    .form-optional{display:inline-block;background:var(--gray-light);color:var(--gray);font-size:10px;font-weight:700;padding:2px 8px;border-radius:2px;margin-left:8px;letter-spacing:.05em}
+    .form-input,.form-select,.form-textarea{width:100%;padding:14px 18px;font-size:15px;font-family:var(--sans);border:2px solid var(--gray-light);border-radius:6px;color:var(--text);background:#fff;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+    .form-input:focus,.form-select:focus,.form-textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(26,58,110,.1)}
+    .form-textarea{resize:vertical;min-height:140px;line-height:1.7}
+    .form-select{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238090a8' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:44px}
+    .form-row-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .form-hint{font-size:12px;color:var(--gray);margin-top:6px;line-height:1.6}
+    .checkbox-group{display:flex;flex-wrap:wrap;gap:12px}
+    .checkbox-item{display:flex;align-items:center;gap:8px;cursor:pointer}
+    .checkbox-item input[type=checkbox]{width:18px;height:18px;accent-color:var(--navy);cursor:pointer}
+    .checkbox-item span{font-size:14px;color:var(--text-light)}
+    .privacy-box{background:var(--off-white);border-radius:6px;padding:16px 20px;margin-bottom:28px;border-left:3px solid var(--pink)}
+    .privacy-box-title{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:8px}
+    .privacy-box-text{font-size:12px;color:var(--text-light);line-height:1.8}
+    .privacy-agree{display:flex;align-items:center;gap:10px;margin-top:12px;cursor:pointer}
+    .privacy-agree input[type=checkbox]{width:18px;height:18px;accent-color:var(--pink);cursor:pointer;flex-shrink:0}
+    .privacy-agree span{font-size:14px;font-weight:700;color:var(--text)}
+    .submit-btn{width:100%;padding:20px;background:var(--pink);color:#fff;font-size:17px;font-weight:700;font-family:var(--sans);border:none;border-radius:6px;cursor:pointer;letter-spacing:.08em;transition:all .25s;display:flex;align-items:center;justify-content:center;gap:10px}
+    .submit-btn:hover{background:var(--pink-light);transform:translateY(-2px);box-shadow:0 8px 28px rgba(214,56,112,.4)}
+    .submit-btn:disabled{background:var(--gray);cursor:not-allowed;transform:none;box-shadow:none}
+    .form-note{text-align:center;font-size:12px;color:var(--gray);margin-top:14px}
+    .thanks-msg{display:none;text-align:center;padding:60px 40px}
+    .thanks-msg.visible{display:block}
+    .thanks-icon{font-size:60px;margin-bottom:20px}
+    .thanks-title{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--navy);margin-bottom:16px}
+    .thanks-text{font-size:15px;color:var(--text-light);line-height:1.9}
+
+    /* INFO CARDS：ピンク薄背景 */
+    .info-cards-section{
+      padding:0 0 88px;
+      background-color:var(--off-white);
+      background-image:radial-gradient(circle,rgba(26,58,110,.05) 1px,transparent 1px);
+      background-size:28px 28px;
+    }
+    .info-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .info-card{background:#fff;border-radius:10px;padding:28px;box-shadow:0 3px 20px rgba(14,37,80,.08);text-align:center;border-top:4px solid var(--navy);transition:transform .25s}
+    .info-card:hover{transform:translateY(-4px)}
+    .info-card:nth-child(2){border-top-color:var(--pink)}
+    .info-card:nth-child(3){border-top-color:#059669}
+    .info-card-icon{font-size:36px;margin-bottom:12px}
+    .info-card-title{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--navy);margin-bottom:8px}
+    .info-card-desc{font-size:13px;color:var(--text-light);line-height:1.85}
+
+    /* CTA */
+    .cta-section{background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy) 60%,#1f3d80 100%);padding:88px 0;text-align:center;position:relative;overflow:hidden}
+    .cta-section::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink))}
+    .cta-section::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink))}
+    .cta-title{font-family:var(--serif);font-size:clamp(22px,3vw,36px);color:#fff;font-weight:700;margin-bottom:16px;line-height:1.5}
+    .cta-desc{color:rgba(255,255,255,.75);font-size:16px;margin-bottom:40px;line-height:1.85}
+    .cta-tel-wrap{margin-bottom:32px}
+    .cta-tel-label{font-size:13px;color:rgba(255,255,255,.6);margin-bottom:8px;letter-spacing:.1em}
+    .cta-tel{font-family:var(--serif);font-size:clamp(36px,5vw,56px);color:#fff;font-weight:700}
+    .cta-tel a{color:inherit}
+    .cta-hours{font-size:13px;color:rgba(255,255,255,.55);margin-top:6px}
+    .cta-btns{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:16px 32px;font-size:15px;font-weight:700;border-radius:4px;letter-spacing:.05em;transition:all .25s;cursor:pointer;border:none}
+    .btn-cp{background:var(--pink);color:#fff}
+    .btn-cp:hover{background:var(--pink-light);transform:translateY(-2px);box-shadow:0 6px 20px rgba(214,56,112,.45)}
+    .btn-co{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45)}
+    .btn-co:hover{background:rgba(255,255,255,.1);border-color:#fff}
+
+    /* FOOTER */
+    .site-footer{background:var(--navy-dark)}
+    .site-footer::before{content:'';display:block;height:3px;background:linear-gradient(90deg,var(--pink),#f07aab,var(--pink))}
+    .footer-main{max-width:1200px;margin:0 auto;padding:56px 24px 36px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+    .fc{font-family:var(--serif);font-size:16px;color:#fff;font-weight:700;margin-bottom:4px}
+    .ft{font-size:11px;color:rgba(255,255,255,.45);margin-bottom:16px}
+    .fa{font-size:13px;line-height:2;color:rgba(255,255,255,.6)}
+    .ftel{font-family:var(--serif);font-size:22px;font-weight:700;color:#fff;margin-top:10px}
+    .fnt{font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--pink);margin-bottom:14px;text-transform:uppercase}
+    .fnl{list-style:none}
+    .fnl li{margin-bottom:8px}
+    .fnl a{font-size:13px;color:rgba(255,255,255,.6);transition:color .2s}
+    .fnl a:hover{color:#fff}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:18px 24px;max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+    .fcopy{font-size:12px;color:rgba(255,255,255,.35)}
+    .float-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:900;background:var(--navy-dark);padding:12px 16px;box-shadow:0 -3px 20px rgba(0,0,0,.3);flex-direction:column;align-items:center;gap:6px;border-top:3px solid var(--pink)}
+    .float-cta-tel{color:#fff;font-size:22px;font-weight:700;font-family:var(--serif)}
+    .float-cta-tel a{color:inherit}
+    .float-cta-sub{font-size:11px;color:rgba(255,255,255,.55)}
+
+    @media(max-width:900px){
+      .global-nav,.header-tel{display:none}
+      .hamburger{display:flex}
+      .tel-cards{grid-template-columns:1fr}
+      .form-row-2{grid-template-columns:1fr}
+      .info-cards{grid-template-columns:1fr}
+      .form-body{padding:28px 20px}
+      .form-header{padding:24px 20px}
+      .footer-main{grid-template-columns:1fr;gap:28px}
+      .footer-bottom{flex-direction:column;gap:8px;text-align:center}
+      .float-cta{display:flex}
+      body{padding-bottom:76px}
+    }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo"><a href="index.html"><div class="logo-mark">亀</div><div class="logo-text"><div class="company">（有）カメイ塗装</div><div class="tagline">Office Kamei Toso / 越谷市の外壁・屋根塗装専門店</div></div></a></div>
+    <nav class="global-nav"><ul><li><a href="index.html">TOP</a></li><li><a href="service.html">サービス</a></li><li><a href="works.html">施工実績</a></li><li><a href="company.html">会社概要</a></li><li><a href="contact.html" class="active">お問い合わせ</a></li></ul></nav>
+    <div class="header-tel"><div class="tel-label">無料相談・お見積り</div><div class="tel-num">048-988-1789</div></div>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMenu()">TOP</a><a href="service.html" onclick="toggleMenu()">サービス案内</a><a href="works.html" onclick="toggleMenu()">施工実績</a><a href="company.html" onclick="toggleMenu()">会社概要</a><a href="contact.html" onclick="toggleMenu()">お問い合わせ</a>
+</div>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">TOP</a><span>›</span><span style="color:rgba(255,255,255,.7)">お問い合わせ</span></div>
+    <div class="page-hero-en">Contact</div>
+    <h1 class="page-hero-title">お問い合わせ</h1>
+  </div>
+</section>
+
+<!-- CONTACT：ドット背景 -->
+<section class="contact-section">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:44px">
+      <div class="section-en">Contact</div>
+      <h2 class="section-title">お気軽に<span>ご相談</span>ください</h2>
+      <div class="divider"></div>
+      <p style="margin-top:16px;font-size:15px;color:var(--text-light);line-height:1.85">点検・お見積りはすべて無料です。しつこい営業は一切いたしません。<br>外壁・屋根のことでお気になることがあればまずはお気軽にご連絡ください。</p>
+    </div>
+
+    <!-- TEL CARDS -->
+    <div class="tel-cards">
+      <div class="tel-card">
+        <div class="tel-card-header navy"><div class="tel-card-title">📞 お電話でのご相談</div><div class="tel-card-sub">直接お話いただけます。即日対応可能なことも多いです。</div></div>
+        <div class="tel-card-body">
+          <div class="tel-num-large"><a href="tel:0489881789">048-988-1789</a></div>
+          <div class="tel-hours">営業時間 8:00〜18:00（土日祝日対応）</div>
+          <div class="tel-note">FAX：048-988-1790 でもお受けしております。<br>お電話が繋がらない場合は折り返しご連絡いたします。</div>
+        </div>
+      </div>
+      <div class="tel-card">
+        <div class="tel-card-header pink"><div class="tel-card-title">✉ メールでのご相談</div><div class="tel-card-sub">24時間受付。2営業日以内にご返信します。</div></div>
+        <div class="tel-card-body">
+          <div style="font-family:var(--serif);font-size:18px;font-weight:700;color:var(--pink);margin:8px 0">フォームよりお送りください</div>
+          <div class="tel-hours">2営業日以内にご返信いたします</div>
+          <div class="tel-note">お見積り・ご相談内容をできるだけ詳しくご記入いただくと、よりスムーズにご対応できます。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="form-wrap" id="formWrap">
+      <div class="form-header">
+        <div class="form-header-title">無料点検・お見積りのご依頼フォーム</div>
+        <div class="form-header-sub">すべての項目を入力し、送信ボタンを押してください。※印は必須項目です。</div>
+      </div>
+      <div class="form-body" id="formBody">
+        <div class="form-row"><label class="form-label">お名前<span class="form-required">必須</span></label><input type="text" class="form-input" id="name" placeholder="例：亀井 実" autocomplete="name"></div>
+        <div class="form-row-2">
+          <div class="form-row" style="margin-bottom:0"><label class="form-label">電話番号<span class="form-required">必須</span></label><input type="tel" class="form-input" id="tel" placeholder="例：048-988-1789" autocomplete="tel"><div class="form-hint">ハイフンあり・なし、どちらでも構いません</div></div>
+          <div class="form-row" style="margin-bottom:0"><label class="form-label">メールアドレス<span class="form-optional">任意</span></label><input type="email" class="form-input" id="email" placeholder="例：info@example.com" autocomplete="email"></div>
+        </div>
+        <div class="form-row" style="margin-top:28px"><label class="form-label">ご住所（施工予定地）<span class="form-required">必須</span></label><input type="text" class="form-input" id="address" placeholder="例：埼玉県越谷市大間野町3-27-3" autocomplete="street-address"><div class="form-hint">施工予定の建物のご住所をご記入ください</div></div>
+        <div class="form-row">
+          <label class="form-label">お問い合わせ内容<span class="form-required">必須</span></label>
+          <div class="checkbox-group">
+            <label class="checkbox-item"><input type="checkbox" name="type" value="外壁塗装"><span>外壁塗装</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="type" value="屋根塗装"><span>屋根塗装</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="type" value="外壁・屋根同時"><span>外壁・屋根同時</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="type" value="防水工事"><span>防水工事</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="type" value="雨漏り修理"><span>雨漏り修理</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="type" value="その他"><span>その他</span></label>
+          </div>
+        </div>
+        <div class="form-row"><label class="form-label">建物の種類<span class="form-optional">任意</span></label><select class="form-select" id="building"><option value="">-- 選択してください --</option><option>木造戸建て（2階建て）</option><option>木造戸建て（3階建て）</option><option>鉄骨・RC戸建て</option><option>アパート・マンション</option><option>店舗・事務所</option><option>その他</option></select></div>
+        <div class="form-row-2">
+          <div class="form-row" style="margin-bottom:0"><label class="form-label">築年数の目安<span class="form-optional">任意</span></label><select class="form-select" id="age"><option value="">-- 選択 --</option><option>10年未満</option><option>10〜15年</option><option>15〜20年</option><option>20〜30年</option><option>30年以上</option></select></div>
+          <div class="form-row" style="margin-bottom:0"><label class="form-label">ご希望の対応時期<span class="form-optional">任意</span></label><select class="form-select" id="timing"><option value="">-- 選択 --</option><option>できるだけ早く</option><option>1〜3ヶ月以内</option><option>3〜6ヶ月以内</option><option>半年以上先</option><option>まずは相談のみ</option></select></div>
+        </div>
+        <div class="form-row" style="margin-top:28px"><label class="form-label">その他ご相談・ご質問<span class="form-optional">任意</span></label><textarea class="form-textarea" id="message" placeholder="外壁のひび割れが気になっている、前回塗装から15年経過している、など何でもお気軽にご記入ください。"></textarea></div>
+        <div class="privacy-box">
+          <div class="privacy-box-title">個人情報の取り扱いについて</div>
+          <p class="privacy-box-text">ご入力いただいた個人情報は、お問い合わせへの返答・施工に関するご連絡のみに使用いたします。第三者への提供・販売は一切行いません。</p>
+          <label class="privacy-agree"><input type="checkbox" id="privacyCheck" onchange="toggleSubmit()"><span>個人情報の取り扱いに同意します</span></label>
+        </div>
+        <button class="submit-btn" id="submitBtn" disabled onclick="handleSubmit()"><span>📨</span><span>上記の内容で送信する</span></button>
+        <p class="form-note">送信後、確認のメールが届かない場合はお電話（048-988-1789）にてご確認ください。</p>
+      </div>
+      <div class="thanks-msg" id="thanksMsg">
+        <div class="thanks-icon">✅</div>
+        <h2 class="thanks-title">お問い合わせを受け付けました</h2>
+        <p class="thanks-text">ご連絡いただきありがとうございます。<br>2営業日以内にご返信いたします。<br><br>お急ぎの場合はお電話（<a href="tel:0489881789" style="color:var(--navy);font-weight:700">048-988-1789</a>）にてご連絡ください。</p>
+        <div style="margin-top:32px"><a href="index.html" style="display:inline-block;background:var(--navy);color:#fff;padding:14px 32px;border-radius:4px;font-weight:700;font-size:15px">トップページに戻る</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INFO CARDS -->
+<div class="info-cards-section">
+  <div class="container">
+    <div class="info-cards">
+      <div class="info-card"><div class="info-card-icon">🔍</div><h3 class="info-card-title">無料点検・診断</h3><p class="info-card-desc">外壁・屋根の状態を代表が直接確認。写真付き診断レポートをご提出します。費用は一切かかりません。</p></div>
+      <div class="info-card"><div class="info-card-icon">📋</div><h3 class="info-card-title">詳細なお見積り</h3><p class="info-card-desc">工事内容・使用塗料・費用を明記した見積書を無料でご提出。わかりやすく丁寧にご説明します。</p></div>
+      <div class="info-card"><div class="info-card-icon">🤝</div><h3 class="info-card-title">しつこい営業なし</h3><p class="info-card-desc">「まず話だけ聞きたい」という方も大歓迎。押しつけの営業は一切いたしません。ご納得いただいてから工事です。</p></div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-main">
+    <div><div class="fc">（有）カメイ塗装</div><div class="ft">Office Kamei Toso</div><p class="fa">〒343-0844<br>埼玉県越谷市大間野町3-27-3<br>建設業許可：埼玉県知事許可 第050916号</p><div class="ftel">048-988-1789</div></div>
+    <div><div class="fnt">Menu</div><ul class="fnl"><li><a href="index.html">トップページ</a></li><li><a href="service.html">サービス案内</a></li><li><a href="works.html">施工実績</a></li><li><a href="company.html">会社概要</a></li><li><a href="contact.html">お問い合わせ</a></li></ul></div>
+    <div><div class="fnt">Service</div><ul class="fnl"><li><a href="service.html#gaiheki">外壁塗装</a></li><li><a href="service.html#yane">屋根塗装</a></li><li><a href="service.html#bousui">防水工事</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><div class="fcopy">© 2024 （有）カメイ塗装 All Rights Reserved.</div><div style="font-size:12px;color:rgba(255,255,255,.3)">埼玉県知事許可（般-3）第050916号</div></div>
+</footer>
+<div class="float-cta"><div class="float-cta-tel"><a href="tel:0489881789">📞 048-988-1789</a></div><div class="float-cta-sub">無料見積り受付中 ／ 8:00〜18:00</div></div>
+<script>
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+function toggleSubmit(){document.getElementById('submitBtn').disabled=!document.getElementById('privacyCheck').checked}
+function handleSubmit(){
+  const name=document.getElementById('name').value.trim();
+  const tel=document.getElementById('tel').value.trim();
+  const address=document.getElementById('address').value.trim();
+  const types=document.querySelectorAll('input[name="type"]:checked');
+  if(!name){alert('お名前をご入力ください。');return}
+  if(!tel){alert('電話番号をご入力ください。');return}
+  if(!address){alert('施工予定地のご住所をご入力ください。');return}
+  if(types.length===0){alert('お問い合わせ内容を選択してください。');return}
+  document.getElementById('formBody').style.display='none';
+  document.getElementById('thanksMsg').classList.add('visible');
+  window.scrollTo({top:document.getElementById('formWrap').offsetTop-100,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
